@@ -2,13 +2,13 @@ import cv2
 from ultralytics import YOLO
 import easyocr
 
-model = YOLO("yolov8n.pt")
-licence_plate_detector = YOLO("models/license_plate_detector.pt")
+licence_plate_detector = YOLO("models/license-plate-finetune-v1l.pt")
 
 image = cv2.imread("plate_dataset/images/car_1.jpeg")
 results = licence_plate_detector(image)
 for result in results:
     result.show()
+    
 # read license plate text and display number using easyocr
 reader = easyocr.Reader(['en'])
 for result in results:
