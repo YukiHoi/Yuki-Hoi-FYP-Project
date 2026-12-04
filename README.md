@@ -19,9 +19,6 @@ The proposed system uses three cameras:
 - YOLO-World
 - OpenCV
 - EasyOCR
-- PostgreSQL
-- SonarQube
-- pytest
 
 ## Current Stage
 
